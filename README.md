@@ -1,22 +1,51 @@
 # Tic-Tac-Toe Game
 
-A classic, interactive Tic-Tac-Toe web application built with a focus on clean logic, smooth user interaction, and a minimalist design.
+A classic, interactive Tic-Tac-Toe web application built with clean game logic, smooth user interaction, and a minimalist design.
 
 ## Features
-* **Two-Player Mode:** Play locally with alternating turns for Player "O" and Player "X".
-* **Real-time Win Detection:** Uses an optimized array matrix to evaluate standard winning combinations instantly upon every move.
-* **Smart UI State Management:** Automatically disables grid spaces once a winner is declared to prevent post-game inputs.
-* **Smooth Resetting:** Quick action buttons to wipe the grid, reset the states, and start a fresh match immediately.
-* **Fully Responsive UI:** Built using relative viewport units (`vmin`, `vh`) to ensure a perfectly centered and scaled grid across mobile devices and desktop monitors.
+
+- **Two-Player Mode:** Play locally with alternating turns between Player X and Player O.
+- **Real-Time Win Detection:** Instantly checks all winning combinations after every move.
+- **Draw Detection:** Automatically detects when the game ends in a draw.
+- **Game State Management:** Disables the board once a winner is declared to prevent further moves.
+- **Quick Reset:** Restart the game anytime with a single click.
+- **Responsive Design:** Built using responsive CSS units (`vmin`, `vh`) for a consistent experience across desktop and mobile devices.
 
 ## Project Structure
-* `index.html` - The semantic structural blueprint containing the game container, interactive grid buttons, and notification panels.
-* `style.css` - Custom style sheets providing a clean minimalist color palette, layout centering via Flexbox, card shadows, and responsive sizing.
-* `app.js` - The core application logic governing state tracking, DOM event listeners, board clearing routines, and winning configuration lookups.
+
+- `index.html` – Contains the game layout, board, and control buttons.
+- `style.css` – Handles styling, responsive layout, colors, and animations.
+- `app.js` – Implements the game logic, player turns, win detection, draw detection, and reset functionality.
 
 ## Getting Started
 
-1. Clone the repository to your local machine:
-   ```bash
-   git clone [https://github.com/Phinix-Morgan/tic-tac-toe-game.git](https://github.com/Phinix-Morgan/tic-tac-toe-game.git)
-   
+### Clone the repository
+
+```bash
+git clone https://github.com/Phinix-Morgan/tic-tac-toe-game.git
+cd tic-tac-toe-game
+```
+
+### Run the project
+
+Simply open `index.html` in your preferred web browser.
+
+No installation or additional dependencies are required.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+
+## Future Improvements
+
+- Play against AI
+- Scoreboard
+- Sound effects
+- Dark mode
+- Online multiplayer
+
+## License
+
+This project is open source and available under the MIT License.
